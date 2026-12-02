@@ -49,9 +49,9 @@ The part number is set into the bottom of every part, so a tray can be printed a
 
 ![Two ER20 sets on one plate](images/plate-two-er20-sets.png)
 
-## Use
+## License
 
-No license has been chosen yet, so all rights are reserved for now. You are welcome to print these for your own
-shop. Please ask before selling the files or prints of them.
+Free for personal use: print these for yourself, at home or in your own shop. Selling the files or prints, or
+sharing the files elsewhere, needs permission. The full terms are in [LICENSE.md](LICENSE.md).
 
 Questions, or want a set printed for you? [softjawdesign.com](https://www.softjawdesign.com/quote/?process=fdm).
